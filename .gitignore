@@ -1,0 +1,17 @@
+backend/data/redam_data/
+backend/data/*.zip
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+.DS_Store
+frontend/public/data/
+frontend/public/py/
+frontend/out/
+frontend/.next-static/
+frontend/tsconfig.tsbuildinfo
+
+# berkas lama / hasil unduhan
+redam.zip
+*.zip
