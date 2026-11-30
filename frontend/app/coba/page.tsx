@@ -449,7 +449,7 @@ export default function Coba() {
 
           {/* ---------- hasil ---------- */}
           <div className="flex min-w-0 flex-col gap-4" aria-busy={sibuk}>
-            <h2 ref={judulHasil} tabIndex={-1} className="sr-only">Hasil pemfilteran</h2>
+            <h2 ref={judulHasil} tabIndex={-1} className="sr-only scroll-mt-24">Hasil pemfilteran</h2>
             {!hasil ? (
               <div className="kartu relative grid min-h-[440px] place-items-center overflow-hidden p-8 text-center">
                 <div aria-hidden className="absolute inset-x-0 bottom-0 flex h-28 items-end gap-[3px] px-6 opacity-60">

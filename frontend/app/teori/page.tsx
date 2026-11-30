@@ -64,7 +64,7 @@ export default function Teori() {
     <>
       <Nav />
       <main id="isi" className="mx-auto grid max-w-[1240px] gap-10 px-4 pt-10 sm:px-6 sm:pt-16 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-16">
-        <aside className="lg:sticky lg:top-8 lg:self-start">
+        <aside className="lg:sticky lg:top-28 lg:self-start">
           <p className="label-mono text-rimba-500">Panduan</p>
           <h1 className="mt-3 text-h1 font-semibold text-rimba">Teori singkat</h1>
           <nav aria-label="Daftar isi" className="mt-6">
@@ -81,7 +81,7 @@ export default function Teori() {
         </aside>
         <div className="grid">
           {BAGIAN.map((b, i) => (
-            <section key={b.id} id={b.id} aria-labelledby={`h-${b.id}`} className="scroll-mt-8 border-t border-rimba/15 py-10 first:border-t-0 first:pt-0 lg:first:pt-2">
+            <section key={b.id} id={b.id} aria-labelledby={`h-${b.id}`} className="scroll-mt-28 border-t border-rimba/15 py-10 first:border-t-0 first:pt-0 lg:first:pt-2">
               <p className="angka label-mono text-rimba-500">0{i + 1}</p>
               <h2 id={`h-${b.id}`} className="mt-2 text-[clamp(1.5rem,1.2rem+1.2vw,2.125rem)] font-semibold leading-tight tracking-[-0.025em] text-tinta">{b.judul}</h2>
               <div className="mt-4 grid max-w-[66ch] gap-3 text-[16px] leading-7 text-tinta-60">

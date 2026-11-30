@@ -60,7 +60,7 @@ export default function Beranda() {
 
         <section aria-labelledby="judul-pelajaran" className="mx-auto max-w-[1240px] px-4 pt-28 sm:px-6">
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-            <div className="lg:sticky lg:top-8 lg:self-start">
+            <div className="lg:sticky lg:top-28 lg:self-start">
               <h2 id="judul-pelajaran" className="text-h2 font-semibold text-rimba">{B.pelajaranJudul}</h2>
               <p className="mt-4 max-w-[40ch] text-[16px] leading-7 text-tinta-60">{B.pelajaranSub}</p>
             </div>
